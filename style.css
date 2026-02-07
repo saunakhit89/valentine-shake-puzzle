@@ -1,0 +1,45 @@
+body {
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #ff758c, #ff7eb3);
+  color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+#puzzle {
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+}
+
+.tile {
+  width: 100px;
+  height: 100px;
+  background-size: 300px 300px;
+  border-radius: 6px;
+}
+
+.tile.selected {
+  outline: 3px solid white;
+}
+
+.shake {
+  animation: shake 0.3s infinite;
+}
+
+@keyframes shake {
+  0% { transform: translate(2px, 2px); }
+  50% { transform: translate(-2px, -2px); }
+  100% { transform: translate(2px, -2px); }
+}
+
+#status {
+  white-space: pre-line;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
